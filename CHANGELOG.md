@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/) and this 
 
 ## Unreleased
 
+### Fixed
+
+- `version` reports the Go module version for binaries installed with `go install`, instead of `0.0.0-git`. The toolchain's leading `v` is omitted so the text matches release builds. Builds with no recorded version still report `0.0.0-git`. Release builds are unchanged. ([#593][i593])
+
+[i593]: https://github.com/gphotosuploader/gphotos-uploader-cli/issues/593
+
 ## 6.0.0
 
 ### Added
